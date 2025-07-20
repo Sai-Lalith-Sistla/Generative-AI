@@ -17,6 +17,9 @@ This repository is a personal learning archive and a practical resource for unde
 
 Explore how core GenAI components work behind the scenes.
 
+- ✍️ **NLP Basics**
+  Case folding, Special character removal, Contractions, Tokenization, Stop Word Removal, N-grams, Vectorization, Word Embeddings, Bag of Words, TF-IDF, word2vec, NER
+
 - 🔍 **Chunking, Embeddings & Semantic Search on Wikipedia Pages**  
   Learn how to chunk large text, generate embeddings, and run semantic search using vector databases.
 
@@ -79,7 +82,6 @@ Deep dive into modern NLP using fine-tuned and pre-trained transformer models fo
 ### 🧪 LangChain Experiments  
 Explore the power of **LangChain** through hands-on demonstrations covering conversational agents, image generation, memory, and retrieval-augmented generation (RAG).
 
----
 
 #### 📘 Foundations  
 - **OpenAI Chat with LangChain**  
@@ -91,7 +93,6 @@ Explore the power of **LangChain** through hands-on demonstrations covering conv
 - **Image Generation with DALL·E**  
   Generate images from prompts using DALL·E via LangChain integration.
 
----
 
 #### 🧠 LLM & Memory  
 - **01 – OpenAI Chat vs Generic LLMs**  
@@ -100,7 +101,6 @@ Explore the power of **LangChain** through hands-on demonstrations covering conv
 - **07 – LangChain Memory**  
   Demonstrate conversation continuity using different memory modules (e.g., `ConversationBufferMemory`, `ConversationSummaryMemory`).
 
----
 
 #### 📚 RAG Workflow  
 - **09 – Retrieval-Augmented Generation (RAG)**  
