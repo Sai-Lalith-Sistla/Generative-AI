@@ -133,3 +133,24 @@ Experimenting with multi-agent LLM-based workflows using **Microsoft AutoGen**.
 
 ---
 
+### 🧠 DSPy  
+Program LLM pipelines with signatures, modules, and optimizers using **Microsoft DSPy**.
+
+#### 📘 Fundamentals  
+- **0 – DSPy Signatures**  
+  Define input/output contracts for LM calls using class-based or string-based signatures.
+
+- **0 – DSPy Modules**  
+  Build LLM interfaces using `dspy.Predict`, `dspy.ChainOfThought`, and custom modules.
+
+- **0 – Custom Agents**  
+  Build interactive agents with sub-modules (e.g., Name the Celebrity game).
+
+#### 🐛 Debugging  
+- **1 – MLflow Tracing**  
+  Debug complex DSPy programs using MLflow tracing for full interpretability.
+
+- **1 – React Agents**  
+  Build agents with reasoning + tool calling (e.g., Airline Customer Service agent).
+
+---
