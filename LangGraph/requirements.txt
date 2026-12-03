@@ -1,0 +1,6 @@
+# Pinned 2026-12-02
+langgraph==1.2.25
+langchain-groq==1.2.1
+langchain-core==1.8.4
+langchain==1.5.2
+python-dotenv==1.2.4
